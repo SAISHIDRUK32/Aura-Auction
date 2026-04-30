@@ -1,0 +1,12 @@
+{
+  "name": "aura-auction-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "demo": "npm --prefix frontend run dev",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "server:dev": "npm --prefix server run dev",
+    "server:build": "npm --prefix server run build"
+  }
+}

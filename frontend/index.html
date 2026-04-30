@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AURA-Auction</title>
+    <script>
+      window.addEventListener('error', function(event) {
+        document.body.innerHTML += '<div style="color:red;font-size:20px;z-index:9999;position:relative;background:black;padding:10px;">ERROR: ' + (event.error ? event.error.stack : event.message) + '</div>';
+      });
+      window.addEventListener('unhandledrejection', function(event) {
+        document.body.innerHTML += '<div style="color:red;font-size:20px;z-index:9999;position:relative;background:black;padding:10px;">REJECTION: ' + (event.reason ? event.reason.stack : event.reason) + '</div>';
+      });
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

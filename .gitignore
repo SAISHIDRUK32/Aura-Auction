@@ -1,0 +1,45 @@
+# ========================
+# ENVIRONMENT (IMPORTANT)
+# ========================
+.env
+.env.*
+frontend/.env
+server/.env
+
+# ========================
+# NODE MODULES
+# ========================
+node_modules/
+frontend/node_modules/
+server/node_modules/
+
+# ========================
+# BUILD FILES
+# ========================
+dist/
+frontend/dist/
+server/dist/
+
+# ========================
+# LOG FILES
+# ========================
+*.log
+
+# ========================
+# IDE / EDITOR
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ========================
+# OS FILES
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# SYSTEM / RUNTIME
+# ========================
+.chrome-runtime-profile/
